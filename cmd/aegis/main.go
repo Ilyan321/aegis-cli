@@ -1,3 +1,7 @@
+// Command aegis is a fast pre-commit secret scanner for Git repositories.
+// It scans staged changes, working trees, and history for leaked credentials
+// using provider-prefix gating, pattern matching, and Shannon entropy analysis,
+// exiting non-zero when findings meet the configured severity threshold.
 package main
 
 import (
