@@ -83,7 +83,7 @@ When designing the platform or instructing an AI agent to build platform integra
 
 * `--format=json`: Emits strict, parseable JSON report to stdout (or `--output=path.json`).
 * `--verify`: Enables live token verification against provider endpoints.
-* `--fail-on=CRITICAL|HIGH|MED|LOW`: Sets exit code threshold. Defaults to `LOW` (fails on any finding).
+* `--fail-on=CRITICAL|HIGH|MEDIUM|LOW`: Sets exit code threshold. Defaults to `CRITICAL` (fails only on critical findings).
 * `--no-color`: Disables ANSI escape sequences (recommended for machine logs).
 * `--concurrency=N`: Bounds worker pool concurrency (defaults to `runtime.NumCPU()`).
 

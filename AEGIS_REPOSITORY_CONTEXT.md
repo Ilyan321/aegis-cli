@@ -275,7 +275,7 @@ It counts rune frequencies, calculates each character's probability, and sums th
 | Base64-like | 20 | 4.5 |
 | Alphanumeric/punctuation | 16 | 4.7 |
 
-A special rule rejects 40-character hexadecimal strings below entropy `3.95`, reducing false positives from Git commit SHA values.
+A special rule rejects 40-character hexadecimal strings below entropy `3.98`, reducing false positives from Git commit SHA values.
 
 ### Repetition and sequence filtering
 
